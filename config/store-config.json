@@ -1,0 +1,75 @@
+{
+  "store_name": "Sticker Store",
+  "tagline": "Original designs, premium stickers",
+  "description": "A curated collection of original, artist-designed stickers printed on demand with premium materials. Vinyl, holographic, and paper options available.",
+
+  "brand": {
+    "colors": {
+      "primary": "#2D2D2D",
+      "secondary": "#FF6B35",
+      "accent": "#4ECDC4",
+      "background": "#FAFAFA",
+      "text": "#1A1A1A",
+      "muted": "#6B7280"
+    },
+    "typography": {
+      "heading_font": "Inter",
+      "body_font": "Inter",
+      "monospace_font": "JetBrains Mono",
+      "base_size": "16px",
+      "heading_weight": "700",
+      "body_weight": "400"
+    },
+    "logo": {
+      "primary": "assets/logo/logo-primary.svg",
+      "icon": "assets/logo/logo-icon.svg",
+      "favicon": "assets/logo/favicon.ico"
+    }
+  },
+
+  "social": {
+    "instagram": "https://instagram.com/PLACEHOLDER",
+    "tiktok": "https://tiktok.com/@PLACEHOLDER",
+    "twitter": "https://twitter.com/PLACEHOLDER",
+    "pinterest": "https://pinterest.com/PLACEHOLDER"
+  },
+
+  "shipping": {
+    "zones": [
+      {
+        "name": "US Domestic",
+        "countries": ["US"],
+        "production_days": { "min": 2, "max": 5 },
+        "shipping_days": { "min": 3, "max": 7 },
+        "carriers": ["USPS", "UPS"],
+        "free_shipping_threshold_usd": 25.00
+      }
+    ],
+    "notes": "International shipping deferred to Phase 2. All times are business days."
+  },
+
+  "support": {
+    "email": "support@PLACEHOLDER.com",
+    "response_time_hours": 24,
+    "refund_auto_approve_threshold_usd": 10.00
+  },
+
+  "analytics": {
+    "google_analytics_4": {
+      "measurement_id": "G-XXXXXXXXXX",
+      "stream_id": "PLACEHOLDER"
+    },
+    "shopify_analytics": {
+      "enabled": true,
+      "plan": "basic"
+    },
+    "meta_pixel_id": "PLACEHOLDER",
+    "tiktok_pixel_id": "PLACEHOLDER"
+  },
+
+  "seo": {
+    "default_title_suffix": " | Sticker Store",
+    "meta_description": "Shop original, artist-designed premium stickers. Vinyl, holographic, and paper options. Waterproof and durable. Free shipping on orders over $25.",
+    "og_image": "assets/social/og-default.jpg"
+  }
+}

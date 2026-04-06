@@ -1,0 +1,116 @@
+{
+  "collections": {
+    "by_theme": [
+      {
+        "slug": "space-animals",
+        "title": "Space Animals",
+        "description": "Cosmic creatures floating through the galaxy.",
+        "cover_image": "assets/collections/space-animals-cover.jpg",
+        "sort_order": 1
+      },
+      {
+        "slug": "retro-vibes",
+        "title": "Retro Vibes",
+        "description": "Throwback designs inspired by the 70s, 80s, and 90s.",
+        "cover_image": "assets/collections/retro-vibes-cover.jpg",
+        "sort_order": 2
+      },
+      {
+        "slug": "nature-botanical",
+        "title": "Nature & Botanical",
+        "description": "Plants, flowers, and the beauty of the natural world.",
+        "cover_image": "assets/collections/nature-botanical-cover.jpg",
+        "sort_order": 3
+      },
+      {
+        "slug": "cute-food",
+        "title": "Cute Food",
+        "description": "Adorable kawaii-style food and drink characters.",
+        "cover_image": "assets/collections/cute-food-cover.jpg",
+        "sort_order": 4
+      }
+    ],
+    "by_artist": [
+      {
+        "slug": "artist-luna-voss",
+        "title": "Luna Voss",
+        "bio": "Digital illustrator specializing in cosmic and surreal themes.",
+        "portfolio_url": "https://lunavoss.art",
+        "product_slugs": ["cosmic-cat-nebula"]
+      },
+      {
+        "slug": "artist-marco-diaz",
+        "title": "Marco Diaz",
+        "bio": "Retro graphic designer with a love for vintage Americana.",
+        "portfolio_url": "https://marcodiaz.design",
+        "product_slugs": ["retro-sunset-van"]
+      },
+      {
+        "slug": "artist-emi-tanaka",
+        "title": "Emi Tanaka",
+        "bio": "Botanical watercolor artist and stationery enthusiast.",
+        "portfolio_url": "https://emitanaka.co",
+        "product_slugs": ["botanical-garden-sheet"]
+      }
+    ],
+    "by_type": [
+      {
+        "slug": "type-die-cut",
+        "title": "Die-Cut Stickers",
+        "description": "Precision-cut to the exact outline of the design.",
+        "sticker_type_filter": "die-cut"
+      },
+      {
+        "slug": "type-kiss-cut",
+        "title": "Kiss-Cut Stickers",
+        "description": "Easy-peel stickers on a square backing sheet.",
+        "sticker_type_filter": "kiss-cut"
+      },
+      {
+        "slug": "type-sheet",
+        "title": "Sticker Sheets",
+        "description": "Multiple designs on a single sheet.",
+        "sticker_type_filter": "sheet"
+      },
+      {
+        "slug": "type-bumper",
+        "title": "Bumper Stickers",
+        "description": "Durable, weather-resistant bumper stickers.",
+        "sticker_type_filter": "bumper"
+      }
+    ],
+    "curated": [
+      {
+        "slug": "new-arrivals",
+        "title": "New Arrivals",
+        "description": "The latest additions to the shop.",
+        "rule": {
+          "sort_by": "created_at",
+          "order": "desc",
+          "limit": 20,
+          "status_filter": "published"
+        }
+      },
+      {
+        "slug": "best-sellers",
+        "title": "Best Sellers",
+        "description": "Our most popular stickers, loved by the community.",
+        "rule": {
+          "sort_by": "total_sold",
+          "order": "desc",
+          "limit": 20,
+          "status_filter": "published"
+        }
+      },
+      {
+        "slug": "staff-picks",
+        "title": "Staff Picks",
+        "description": "Hand-picked favorites from the team.",
+        "rule": {
+          "type": "manual",
+          "product_slugs": []
+        }
+      }
+    ]
+  }
+}

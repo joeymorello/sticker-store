@@ -1,0 +1,1 @@
+Shop the ${design_title} ${sticker_type_full}. ${material_finish} finish, ${size_label}" vinyl. Water resistant: ${water_resistant}. By ${artist_name}.

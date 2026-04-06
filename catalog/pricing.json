@@ -1,0 +1,65 @@
+{
+  "pricing": {
+    "cost_components": {
+      "base_cost": {
+        "description": "Per-unit production cost from the POD provider.",
+        "source": "provider"
+      },
+      "shipping_subsidy": {
+        "description": "Flat amount subsidized per order toward shipping cost.",
+        "amount_usd": 0.50
+      },
+      "platform_fee": {
+        "description": "Shopify payment processing fee.",
+        "percent": 2.9,
+        "fixed_usd": 0.30
+      }
+    },
+    "margin": {
+      "target_margin_percent": 55,
+      "minimum_margin_percent": 40,
+      "description": "Target margin after base cost and platform fees. Minimum margin is the floor for any discounted price."
+    },
+    "retail_price_formula": {
+      "description": "retail_price = (base_cost + shipping_subsidy + platform_fixed) / (1 - platform_percent/100 - target_margin/100)",
+      "example": {
+        "base_cost_usd": 2.00,
+        "shipping_subsidy_usd": 0.50,
+        "platform_fixed_usd": 0.30,
+        "platform_percent": 2.9,
+        "target_margin_percent": 55,
+        "calculated_retail_usd": 6.65,
+        "rounded_retail_usd": 6.99
+      }
+    },
+    "bundle_discounts": [
+      {
+        "tier": "3-pack",
+        "min_quantity": 3,
+        "discount_percent": 10,
+        "description": "Buy any 3 stickers, get 10% off."
+      },
+      {
+        "tier": "5-pack",
+        "min_quantity": 5,
+        "discount_percent": 15,
+        "description": "Buy any 5 stickers, get 15% off."
+      },
+      {
+        "tier": "10-pack",
+        "min_quantity": 10,
+        "discount_percent": 20,
+        "description": "Buy any 10 stickers, get 20% off."
+      }
+    ],
+    "shipping": {
+      "free_shipping_threshold_usd": 25.00,
+      "standard_shipping_usd": 3.99,
+      "description": "Free shipping on orders over the threshold. Standard flat rate otherwise."
+    },
+    "rounding": {
+      "strategy": "charm",
+      "description": "Round calculated prices to the nearest .99 ending."
+    }
+  }
+}

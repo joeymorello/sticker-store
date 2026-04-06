@@ -1,0 +1,160 @@
+{
+  "providers": {
+    "primary": {
+      "name": "printful",
+      "enabled": true,
+      "api_key": "PRINTFUL_API_KEY_PLACEHOLDER",
+      "api_base_url": "https://api.printful.com",
+      "webhook_url": "https://PLACEHOLDER.myshopify.com/webhooks/printful",
+      "webhook_secret": "PRINTFUL_WEBHOOK_SECRET_PLACEHOLDER",
+      "auto_fulfill": true,
+      "store_id": null,
+      "settings": {
+        "use_mockup_generator": true,
+        "default_print_technique": "direct-to-film",
+        "packing_slip": {
+          "enabled": true,
+          "include_logo": true,
+          "custom_message": "Thanks for your order! We hope you love your new stickers."
+        }
+      }
+    },
+    "secondary": {
+      "name": "printify",
+      "enabled": false,
+      "api_key": "PRINTIFY_API_KEY_PLACEHOLDER",
+      "api_base_url": "https://api.printify.com/v1",
+      "webhook_url": "https://PLACEHOLDER.myshopify.com/webhooks/printify",
+      "webhook_secret": "PRINTIFY_WEBHOOK_SECRET_PLACEHOLDER",
+      "auto_fulfill": true,
+      "shop_id": null,
+      "settings": {
+        "preferred_print_provider_id": null,
+        "notify_provider_on_publish": false
+      }
+    }
+  },
+
+  "product_type_mapping": {
+    "die_cut_vinyl": {
+      "description": "Custom die-cut vinyl sticker, weatherproof",
+      "printful": {
+        "product_id": "PRINTFUL_PRODUCT_ID_358",
+        "variant_ids": {
+          "2x2": "PRINTFUL_VARIANT_PLACEHOLDER_1",
+          "3x3": "PRINTFUL_VARIANT_PLACEHOLDER_2",
+          "4x4": "PRINTFUL_VARIANT_PLACEHOLDER_3",
+          "5.5x5.5": "PRINTFUL_VARIANT_PLACEHOLDER_4"
+        },
+        "print_area": {
+          "width_px": 1800,
+          "height_px": 1800,
+          "dpi": 300
+        }
+      },
+      "printify": {
+        "blueprint_id": "PRINTIFY_BLUEPRINT_PLACEHOLDER_1",
+        "print_provider_id": "PRINTIFY_PROVIDER_PLACEHOLDER_1",
+        "variant_ids": {
+          "2x2": "PRINTIFY_VARIANT_PLACEHOLDER_1",
+          "3x3": "PRINTIFY_VARIANT_PLACEHOLDER_2",
+          "4x4": "PRINTIFY_VARIANT_PLACEHOLDER_3"
+        }
+      }
+    },
+    "kiss_cut_vinyl": {
+      "description": "Kiss-cut vinyl sticker on backing sheet",
+      "printful": {
+        "product_id": "PRINTFUL_PRODUCT_ID_KISS",
+        "variant_ids": {
+          "2x2": "PRINTFUL_VARIANT_PLACEHOLDER_5",
+          "3x3": "PRINTFUL_VARIANT_PLACEHOLDER_6",
+          "4x4": "PRINTFUL_VARIANT_PLACEHOLDER_7"
+        },
+        "print_area": {
+          "width_px": 1800,
+          "height_px": 1800,
+          "dpi": 300
+        }
+      },
+      "printify": {
+        "blueprint_id": "PRINTIFY_BLUEPRINT_PLACEHOLDER_2",
+        "print_provider_id": "PRINTIFY_PROVIDER_PLACEHOLDER_1",
+        "variant_ids": {
+          "2x2": "PRINTIFY_VARIANT_PLACEHOLDER_8",
+          "3x3": "PRINTIFY_VARIANT_PLACEHOLDER_9",
+          "4x4": "PRINTIFY_VARIANT_PLACEHOLDER_10"
+        }
+      }
+    },
+    "sticker_sheet": {
+      "description": "Sheet of multiple stickers, kiss-cut on single backing",
+      "printful": {
+        "product_id": "PRINTFUL_PRODUCT_ID_SHEET",
+        "variant_ids": {
+          "A5": "PRINTFUL_VARIANT_PLACEHOLDER_8",
+          "A4": "PRINTFUL_VARIANT_PLACEHOLDER_9"
+        },
+        "print_area": {
+          "width_px": 3600,
+          "height_px": 5400,
+          "dpi": 300
+        }
+      },
+      "printify": {
+        "blueprint_id": "PRINTIFY_BLUEPRINT_PLACEHOLDER_3",
+        "print_provider_id": "PRINTIFY_PROVIDER_PLACEHOLDER_2",
+        "variant_ids": {
+          "A5": "PRINTIFY_VARIANT_PLACEHOLDER_11",
+          "A4": "PRINTIFY_VARIANT_PLACEHOLDER_12"
+        }
+      }
+    },
+    "holographic_vinyl": {
+      "description": "Die-cut holographic vinyl sticker",
+      "printful": {
+        "product_id": "PRINTFUL_PRODUCT_ID_HOLO",
+        "variant_ids": {
+          "3x3": "PRINTFUL_VARIANT_PLACEHOLDER_10",
+          "4x4": "PRINTFUL_VARIANT_PLACEHOLDER_11"
+        },
+        "print_area": {
+          "width_px": 1800,
+          "height_px": 1800,
+          "dpi": 300
+        }
+      },
+      "printify": {
+        "blueprint_id": null,
+        "note": "Holographic not available via Printify. Printful only."
+      }
+    },
+    "clear_vinyl": {
+      "description": "Die-cut transparent/clear vinyl sticker",
+      "printful": {
+        "product_id": "PRINTFUL_PRODUCT_ID_CLEAR",
+        "variant_ids": {
+          "3x3": "PRINTFUL_VARIANT_PLACEHOLDER_12",
+          "4x4": "PRINTFUL_VARIANT_PLACEHOLDER_13"
+        },
+        "print_area": {
+          "width_px": 1800,
+          "height_px": 1800,
+          "dpi": 300
+        }
+      },
+      "printify": {
+        "blueprint_id": null,
+        "note": "Clear vinyl not available via Printify. Printful only."
+      }
+    }
+  },
+
+  "defaults": {
+    "active_provider": "printful",
+    "fallback_enabled": false,
+    "fallback_trigger": "manual",
+    "default_sticker_finish": "glossy",
+    "default_sticker_type": "die_cut_vinyl"
+  }
+}

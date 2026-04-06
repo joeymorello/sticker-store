@@ -1,0 +1,89 @@
+{
+  "products": [
+    {
+      "design_slug": "cosmic-cat-nebula",
+      "design_title": "Cosmic Cat Nebula",
+      "artist_name": "Luna Voss",
+      "collection": "space-animals",
+      "provider": "printful",
+      "provider_product_id": "pf-stk-84201",
+      "sticker_type": "die-cut",
+      "shape": "custom-contour",
+      "size_label": "3x3",
+      "width_inches": 3,
+      "height_inches": 3,
+      "material_finish": "holographic",
+      "water_resistant": true,
+      "indoor_outdoor_use": "both",
+      "art_file_master": "assets/masters/cosmic-cat-nebula.psd",
+      "print_file_export": "assets/print/cosmic-cat-nebula-300dpi.png",
+      "mockup_assets": [
+        "assets/mockups/cosmic-cat-nebula-laptop.jpg",
+        "assets/mockups/cosmic-cat-nebula-bottle.jpg"
+      ],
+      "status": "published",
+      "base_cost_usd": 1.95,
+      "retail_price_usd": 4.99,
+      "tags": ["cat", "space", "nebula", "holographic", "animal", "psychedelic"],
+      "created_at": "2026-02-10T14:30:00Z",
+      "updated_at": "2026-03-22T09:15:00Z"
+    },
+    {
+      "design_slug": "retro-sunset-van",
+      "design_title": "Retro Sunset Van",
+      "artist_name": "Marco Diaz",
+      "collection": "retro-vibes",
+      "provider": "printful",
+      "provider_product_id": "pf-stk-84305",
+      "sticker_type": "kiss-cut",
+      "shape": "rectangle",
+      "size_label": "4x2.5",
+      "width_inches": 4,
+      "height_inches": 2.5,
+      "material_finish": "glossy",
+      "water_resistant": true,
+      "indoor_outdoor_use": "both",
+      "art_file_master": "assets/masters/retro-sunset-van.ai",
+      "print_file_export": "assets/print/retro-sunset-van-300dpi.png",
+      "mockup_assets": [
+        "assets/mockups/retro-sunset-van-skateboard.jpg",
+        "assets/mockups/retro-sunset-van-notebook.jpg",
+        "assets/mockups/retro-sunset-van-phone.jpg"
+      ],
+      "status": "published",
+      "base_cost_usd": 2.10,
+      "retail_price_usd": 5.49,
+      "tags": ["van", "sunset", "retro", "70s", "travel", "vintage"],
+      "created_at": "2026-01-18T10:00:00Z",
+      "updated_at": "2026-03-30T16:45:00Z"
+    },
+    {
+      "design_slug": "botanical-garden-sheet",
+      "design_title": "Botanical Garden Sticker Sheet",
+      "artist_name": "Emi Tanaka",
+      "collection": "nature-botanical",
+      "provider": "printify",
+      "provider_product_id": "py-stk-29071",
+      "sticker_type": "sheet",
+      "shape": "rectangle",
+      "size_label": "6x8",
+      "width_inches": 6,
+      "height_inches": 8,
+      "material_finish": "matte",
+      "water_resistant": false,
+      "indoor_outdoor_use": "indoor",
+      "art_file_master": "assets/masters/botanical-garden-sheet.psd",
+      "print_file_export": "assets/print/botanical-garden-sheet-300dpi.pdf",
+      "mockup_assets": [
+        "assets/mockups/botanical-garden-sheet-flat.jpg",
+        "assets/mockups/botanical-garden-sheet-journal.jpg"
+      ],
+      "status": "qa",
+      "base_cost_usd": 3.40,
+      "retail_price_usd": 8.99,
+      "tags": ["botanical", "flowers", "plants", "garden", "nature", "sheet", "journal"],
+      "created_at": "2026-03-05T11:20:00Z",
+      "updated_at": "2026-04-01T08:30:00Z"
+    }
+  ]
+}

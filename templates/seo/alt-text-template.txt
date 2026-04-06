@@ -1,0 +1,1 @@
+${design_title} ${material_finish} ${sticker_type_full} shown on ${placement}

@@ -1,0 +1,126 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sticker-store/catalog/schema.json",
+  "title": "Sticker Product",
+  "description": "Schema for a sticker product in the catalog, linked to Printful/Printify POD fulfillment.",
+  "type": "object",
+  "required": [
+    "design_slug",
+    "design_title",
+    "artist_name"
+  ],
+  "properties": {
+    "design_slug": {
+      "type": "string",
+      "description": "URL-safe unique identifier for the design.",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "design_title": {
+      "type": "string",
+      "description": "Human-readable product title."
+    },
+    "artist_name": {
+      "type": "string",
+      "description": "Name of the artist or designer."
+    },
+    "collection": {
+      "type": "string",
+      "description": "Collection slug this product belongs to."
+    },
+    "provider": {
+      "type": "string",
+      "enum": ["printful", "printify"],
+      "description": "POD fulfillment provider."
+    },
+    "provider_product_id": {
+      "type": "string",
+      "description": "Product ID in the provider system."
+    },
+    "sticker_type": {
+      "type": "string",
+      "enum": ["die-cut", "kiss-cut", "sheet", "bumper"],
+      "description": "Physical sticker format."
+    },
+    "shape": {
+      "type": "string",
+      "enum": ["circle", "oval", "square", "rectangle", "custom-contour"],
+      "description": "Shape of the sticker."
+    },
+    "size_label": {
+      "type": "string",
+      "description": "Human-readable size label, e.g. \"3x3\"."
+    },
+    "width_inches": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Width in inches."
+    },
+    "height_inches": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Height in inches."
+    },
+    "material_finish": {
+      "type": "string",
+      "enum": ["matte", "glossy", "holographic"],
+      "description": "Surface finish of the sticker material."
+    },
+    "water_resistant": {
+      "type": "boolean",
+      "description": "Whether the sticker is water-resistant."
+    },
+    "indoor_outdoor_use": {
+      "type": "string",
+      "enum": ["indoor", "outdoor", "both"],
+      "description": "Intended usage environment."
+    },
+    "art_file_master": {
+      "type": "string",
+      "description": "Path to the master art file (PSD, AI, etc.)."
+    },
+    "print_file_export": {
+      "type": "string",
+      "description": "Path to the print-ready exported file (PNG, PDF)."
+    },
+    "mockup_assets": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Paths to mockup images for storefront display."
+    },
+    "status": {
+      "type": "string",
+      "enum": ["draft", "qa", "published", "archived"],
+      "description": "Product lifecycle status."
+    },
+    "base_cost_usd": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Cost from the POD provider in USD."
+    },
+    "retail_price_usd": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Storefront selling price in USD."
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Searchable tags for filtering and discovery."
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO 8601 timestamp when the product was created."
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO 8601 timestamp when the product was last updated."
+    }
+  },
+  "additionalProperties": false
+}
